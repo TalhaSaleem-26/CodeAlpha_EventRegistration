@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Successful</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+  <div class="bg-white rounded-2xl shadow-xl p-8 max-w-md w-full text-center">
+
+    <h1 class="text-3xl font-bold text-green-600 mb-4">Registered Successfully🎉 </h1>
+
+    <h3 class="text-xl font-bold text-blue-600 mb-4"> Registration Details</h3>
+    
+    <div class="text-left space-y-2 mb-6">
+      <p><span class="font-semibold">Name:</span> <%= user.name %></p>
+      <p><span class="font-semibold">Email:</span> <%= user.email %></p>
+      <p><span class="font-semibold">Event:</span> <%= event.title %></p>
+      <p><span class="font-semibold">Date:</span> <%= event.date.toDateString() %></p>
+      <p ><span class="font-semibold ">Status:</span> <span class="text-red-900"><%= status %></span></p>
+
+    </div>
+
+   
+
+  </div>
+
+</body>
+</html>

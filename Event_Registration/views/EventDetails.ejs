@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title><%= event.title %> | Event Details</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+  <div class="max-w-3xl mx-auto mt-10 bg-white p-8 rounded-lg shadow-md">
+    <h1 class="text-3xl font-bold text-gray-800 mb-4"><%= event.title %></h1>
+
+    <p class="text-gray-600 mb-6"><%= event.description %></p>
+
+    <div class="space-y-2">
+      <p><span class="font-semibold">Created By:</span> <%= event.createdBy.name%></p>
+      <p><span class="font-semibold">Contact:</span> <%= event.createdBy.email%></p>
+
+
+      <p><span class="font-semibold">Location:</span> <%= event.location %></p>
+      <p><span class="font-semibold">Date:</span> <%= event.date.toDateString() %></p>
+      <p><span class="font-semibold">Max Attendees:</span> <%= event.maxAttendees %></p>
+
+    </div>
+
+    <div class="mt-6 flex space-x-4">
+      <a href="/Events" 
+         class="px-6 py-2 bg-gray-500 text-white rounded hover:bg-gray-600 transition">
+         Back to Events
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>

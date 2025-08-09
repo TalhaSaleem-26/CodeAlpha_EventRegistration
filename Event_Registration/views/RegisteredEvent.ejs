@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registered Events</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans p-6">
+
+  <div class="max-w-3xl mx-auto">
+    <h1 class="text-3xl font-bold text-center text-blue-700 mb-6">Registered Events</h1>
+
+    <% if (Finded.length === 0) { %>
+      <p class="text-center text-gray-500">No events registered.</p>
+    <% } else { %>
+      <% Finded.forEach(item => { %>
+        <div class="bg-white shadow-md rounded-lg p-6 mb-4">
+          <h2 class="text-xl font-bold text-blue-600 mb-2"><%= item.event.title %></h2>
+          <p><span class="font-semibold">User:</span> <%= item.user.name %></p>
+          <p><span class="font-semibold">Email:</span> <%= item.user.email %></p>
+          <p><span class="font-semibold">Date:</span> <%= item.event.date.toDateString() %></p>
+          <p><span class="font-semibold">Location:</span> <%= item.event.location %></p>
+          
+          <div class="my-2"><a class="bg-red-600  text-white py-1 px-5 rounded-md hover:bg-red-700 " href="/CancelEvent/<%= item._id %>">Cancel</a></div>
+        </div>
+      <% }) %>
+    <% } %>
+  </div>
+
+</body>
+</html>
